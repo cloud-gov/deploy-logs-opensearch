@@ -379,7 +379,7 @@ jobs:
             UAA_CLIENT_ID: ((uaa-client-id-production))
             UAA_CLIENT_SECRET: ((uaa-client-secret-production))
             TEST_USERS_CREDENTIAL_USERNAME_MAP: ((production-test-users-credential-username-map))
-            CREDHUB_CA_CERT: ((master-bosh-ca.certificate))
+            CREDHUB_CA_CERT: ((bosh-director-info.tooling.ca_cert))
             CREDHUB_CLIENT: ((opensearch-ci-credhub-client-id))
             CREDHUB_SECRET: ((opensearch-ci-credhub-client-secret))
             CREDHUB_SERVER: ((credhub-api-server))
