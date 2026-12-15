@@ -216,13 +216,13 @@ instance_groups:
         - metric-shards-and-replica: /var/vcap/jobs/upload_opensearch_config/index-templates/shards-and-replicas-metrics.json
         - index-settings: /var/vcap/jobs/upload_opensearch_config/index-templates/index-settings.json
         - index-mappings: /var/vcap/jobs/upload_opensearch_config/index-templates/index-mappings.json
-        - component-index-mappings-base: /var/vcap/jobs/opensearch_templates/component-index-mappings-base.json
-        - component-index-mappings-app-cf: /var/vcap/jobs/opensearch_templates/component-index-mappings-app.json
-        - component-index-mappings-metrics: /var/vcap/jobs/opensearch_templates/component-index-mappings-metrics.json
+        - component-index-mappings-base: /var/vcap/jobs/opensearch_templates/config/component-index-mappings-base.json
+        - component-index-mappings-app-cf: /var/vcap/jobs/opensearch_templates/config/component-index-mappings-app.json
+        - component-index-mappings-metrics: /var/vcap/jobs/opensearch_templates/config/component-index-mappings-metrics.json
         index_templates:
-        - index-template: /var/vcap/jobs/opensearch_templates/index-template.json
-        - index-template-app-cf: /var/vcap/jobs/opensearch_templates/index-template-app.json
-        - index-template-metrics: /var/vcap/jobs/opensearch_templates/index-template-metrics.json
+        - index-template: /var/vcap/jobs/opensearch_templates/config/index-template.json
+        - index-template-app-cf: /var/vcap/jobs/opensearch_templates/config/index-template-app.json
+        - index-template-metrics: /var/vcap/jobs/opensearch_templates/config/index-template-metrics.json
     release: opensearch
   - name: upload_tenant
     consumes: *consumes-opensearch-manager

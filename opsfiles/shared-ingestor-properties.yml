@@ -200,7 +200,7 @@
 - type: replace
   path: /instance_groups/name=ingestor_cloudwatch_logs/vm_extensions?
   value: *ingestor-vm-extensions
-
+  
 - type: replace
   path: /instance_groups/name=ingestor_falco/azs?
   value: *ingestor-azs
