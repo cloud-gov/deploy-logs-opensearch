@@ -489,6 +489,7 @@ instance_groups:
         s3:
           bucket: ((cloudwatch_bucket))
           region: ((region))
+          queue: ((ingestor_s3_cloudwatch_queue_name))
       logstash_parser:
         opensearch:
           index: ((alias))
